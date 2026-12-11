@@ -699,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0075-sort-colors) |
 ## Design
 |  |
 | ------- |
@@ -849,4 +850,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2301-match-substring-after-replacement) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
