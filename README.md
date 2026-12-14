@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0057-insert-interval) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0053-maximum-subarray) |
 | [0085-maximal-rectangle](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -523,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0143-reorder-list) |
@@ -811,6 +815,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/0402-remove-k-digits) |
