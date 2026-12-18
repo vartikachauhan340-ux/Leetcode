@@ -1,54 +1,54 @@
 class LFUCache {
-    int capacity;
-    int minFreq;
-    unordered_map<int,pair<int,int>> keyVal;
-    unordered_map<int,list<int>> freqList;
-    unordered_map<int,list<int>::iterator> pos;
 public:
+    int cap, minfreq;
+    unordered_map<int, pair<int , int>> cache;
+    unordered_map<int, list<int>> freqlist;
+    unordered_map<int, list<int>::iterator> position;
     LFUCache(int capacity) {
-        this->capacity = capacity;
-        minFreq = 0;
+        cap= capacity;
+        minfreq=0;
+    }
+    void updatefreq(int key){
+        int freq= cache[key].second;
+        freqlist[freq].erase(position[key]);
+        if(freqlist[freq].empty() && minfreq==freq){
+            minfreq++;
+        }
+        cache[key].second++;
+        int newfreq= freq+1;
+        freqlist[newfreq].push_front(key);
+        position[key]= freqlist[newfreq].begin();
     }
     
     int get(int key) {
-        if(keyVal.find(key) == keyVal.end())
+        if(cache.find(key) == cache.end()){
             return -1;
-        freqList[keyVal[key].second].erase(pos[key]);
-        keyVal[key].second++;
-        freqList[keyVal[key].second].push_back(key);
-        pos[key] = --freqList[keyVal[key].second].end();
-        if(freqList[minFreq].empty())
-            minFreq++;
-        return keyVal[key].first;
+        }
+        updatefreq(key);
+        return cache[key].first;
     }
     
     void put(int key, int value) {
-        if(!capacity)
-            return;
-        if(keyVal.find(key) != keyVal.end()) {
-            keyVal[key].first = value;
-            freqList[keyVal[key].second].erase(pos[key]);
-            keyVal[key].second++;
-            freqList[keyVal[key].second].push_back(key);
-            pos[key] = --freqList[keyVal[key].second].end();
-            if(freqList[minFreq].empty())
-                minFreq++;
+        if(cap ==0){
             return;
         }
-        if(keyVal.size() == capacity) {
-            int delKey = freqList[minFreq].front();
-            keyVal.erase(delKey);
-            pos.erase(delKey);
-            freqList[minFreq].pop_front();
+        if(cache.count(key) > 0){
+            cache[key].first= value;
+            updatefreq(key);
+            return;
         }
-        keyVal[key] = {value,1};
-        freqList[1].push_back(key);
-        pos[key] = --freqList[1].end();
-        minFreq = 1;
+        if(cache.size() == cap){
+            int keytoremove= freqlist[minfreq].back();
+            freqlist[minfreq].pop_back();
+            position.erase(keytoremove);
+            cache.erase(keytoremove);
+        }
+        cache[key] = {value, 1};
+        freqlist[1].push_front(key);
+        position[key] = freqlist[1].begin();
+        minfreq=1;
     }
 };
-
-
 
 /**
  * Your LFUCache object will be instantiated and called as such:
