@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2560-house-robber-iv](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2560-house-robber-iv) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2747-count-zero-request-servers) |
+| [2751-robot-collisions](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2751-robot-collisions) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2848-points-that-intersect-with-cars](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2848-points-that-intersect-with-cars) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2448-minimum-cost-to-make-array-equal](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2747-count-zero-request-servers) |
+| [2751-robot-collisions](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2751-robot-collisions) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -500,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2751-robot-collisions](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2751-robot-collisions) |
 | [3360-stone-removal-game](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
@@ -588,6 +591,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2104-sum-of-subarray-ranges](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2751-robot-collisions](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/2751-robot-collisions) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vartikachauhan340-ux/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Interactive
 |  |
